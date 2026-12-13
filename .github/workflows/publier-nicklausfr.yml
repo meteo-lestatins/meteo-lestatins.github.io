@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  BULLETIN_REVISION: '084df5d7b748a08929062946ef9806b917f85e67'
+  BULLETIN_REVISION: 'be4a87f26168f2135f0cfe95e5c75d902b962627'
 
 jobs:
   build:
